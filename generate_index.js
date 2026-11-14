@@ -100,5 +100,33 @@ for (const cat of CATEGORIES) {
   });
 }
 
+function buildCategoryTags(categoryPosts) {
+  const postsByTag = {};
+
+  for (const post of categoryPosts) {
+    const firstTag = Array.isArray(post.postTag) && post.postTag.length > 0
+      ? String(post.postTag[0]).trim()
+      : '';
+    if (!firstTag) continue;
+
+    if (!postsByTag[firstTag]) {
+      postsByTag[firstTag] = [];
+    }
+    postsByTag[firstTag].push(post.postID);
+  }
+
+  const tags = Object.entries(postsByTag)
+    .map(([name, postIDs]) => ({ name, count: postIDs.length }))
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+
+  return { tags, postsByTag };
+}
+
+const tagsIndex = {};
+for (const [cat, categoryPosts] of Object.entries(posts)) {
+  tagsIndex[cat] = buildCategoryTags(categoryPosts);
+}
+
 fs.writeFileSync(path.join(DATA_DIR, 'posts.json'), JSON.stringify(posts, null, 2), 'utf8');
-console.log(`Successfully generated posts.json with ${posts.blog.length} blogs, ${posts.project.length} projects, ${posts.solving.length} solving, ${posts.about.length} about, and ${posts.policy.length} policy pages.`);
+fs.writeFileSync(path.join(DATA_DIR, 'tags.json'), JSON.stringify(tagsIndex, null, 2), 'utf8');
+console.log(`Successfully generated posts.json and tags.json with ${posts.blog.length} blogs, ${posts.project.length} projects, ${posts.solving.length} solving, ${posts.about.length} about, and ${posts.policy.length} policy pages.`);
