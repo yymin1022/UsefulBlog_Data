@@ -44,14 +44,14 @@ jobs:
       - name: Sync GitHub profile README
         run: node sync_profile.js
 
-      - name: Generate posts.json
+      - name: Generate posts.json and tags.json
         run: node generate_index.js
 
       - name: Commit and push changes
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add about/Useful/post.md posts.json
+          git add about/Useful/post.md posts.json tags.json
           if ! git diff-index --quiet HEAD; then
             git commit -m "chore: Auto-sync profile and generate posts.json [skip ci]"
             git push
@@ -84,6 +84,8 @@ jobs:
               curl -s "https://purge.jsdelivr.net/gh/yymin1022/UsefulBlog_Data@master/about/Useful/post.md"
               echo "Purging cache for posts.json"
               curl -s "https://purge.jsdelivr.net/gh/yymin1022/UsefulBlog_Data@master/posts.json"
+              echo "Purging cache for tags.json"
+              curl -s "https://purge.jsdelivr.net/gh/yymin1022/UsefulBlog_Data@master/tags.json"
             fi
             echo "Purging cache for short_url.json"
             curl -s "https://purge.jsdelivr.net/gh/yymin1022/UsefulBlog_Data@master/short_url.json"
