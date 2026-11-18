@@ -5,8 +5,6 @@ tag: ["Privacy", "Policy"]
 isPinned: false
 url: "useful-privacy-policy-261118"
 ---
-# 개인정보처리방침
-
 유용민(이하 "운영자")은 「개인정보 보호법」 등 관련 법령을 준수하며, 운영자가 제공하는 앱 및 서비스(이하 "서비스") 이용자의 개인정보를 보호하기 위해 다음과 같이 개인정보처리방침을 수립·공개합니다.
 
 - 시행일: 2026년 11월 18일
@@ -15,7 +13,7 @@ url: "useful-privacy-policy-261118"
 
 | 서비스 | 적용 부분 |
 |---|---|
-| 택시미터기 (Android / iOS) | [제1부 공통 사항](#제1부-공통-사항) + [제2부 택시미터기](#제2부-택시미터기) |
+| 택시미터기 (Android / iOS) | 제1부 공통 사항 + 제2부 택시미터기 |
 
 이 방침은 두 부분으로 구성됩니다.
 
@@ -83,7 +81,7 @@ url: "useful-privacy-policy-261118"
 | 구분 | 내용 |
 |---|---|
 | 개인정보 보호책임자 | 유용민 (대표자) |
-| 이메일 | yymin1022@gmail.com |
+| 이메일 | yymin1022&#64;gmail.com |
 
 이용자는 개인정보 보호 관련 문의, 불만 처리, 피해 구제를 위 연락처로 요청할 수 있으며, 운영자는 지체 없이 답변하고 처리하겠습니다.
 
@@ -95,10 +93,10 @@ url: "useful-privacy-policy-261118"
 
 개인정보 침해에 대한 피해 구제나 상담이 필요한 경우 아래 기관에 문의할 수 있습니다.
 
-- 개인정보분쟁조정위원회: 1833-6972 (www.kopico.go.kr)
-- 개인정보침해신고센터: 118 (privacy.kisa.or.kr)
-- 대검찰청: 1301 (www.spo.go.kr)
-- 경찰청: 182 (ecrm.cyber.go.kr)
+- 개인정보분쟁조정위원회: 1833-6972 / kopico.go.kr
+- 개인정보침해신고센터: 118 / privacy.kisa.or.kr
+- 대검찰청: 1301 / spo.go.kr
+- 경찰청: 182 / ecrm.cyber.go.kr
 
 ## 11. 개인정보처리방침의 변경
 
@@ -107,7 +105,7 @@ url: "useful-privacy-policy-261118"
 
 | 공고일 | 시행일 | 변경 내용 |
 |---|---|---|
-| 2026년 11월 20일 | 2026년 11월 20일 | 제정 |
+| 2026년 11월 18일 | 2026년 11월 18일 | 제정 |
 
 ---
 
@@ -160,8 +158,8 @@ url: "useful-privacy-policy-261118"
 
 | 이전받는 자 | 이전 항목 | 이전 국가 | 이전 시기 및 방법 | 이용 목적 | 이용 기간 | 문의처 |
 |---|---|---|---|---|---|---|
-| Google LLC (Firebase Analytics, Crashlytics, Firestore) | 2-2 나항의 Firebase 항목 | 미국 등 Google 데이터센터 소재 국가 | 앱 실행·이용 시 네트워크로 전송 | 이용 통계, 오류 수집, 요금 정보 제공 | 2-2 나항의 보유 기간 | [policies.google.com/privacy](https://policies.google.com/privacy) |
-| Google LLC (AdMob) | 광고 식별자, IP 주소, 기기 정보 | 미국 등 | 광고 노출 시 네트워크로 전송 | 광고 게재 | 광고 사업자 정책에 따름 | [policies.google.com/privacy](https://policies.google.com/privacy) |
+| Google LLC (Firebase Analytics, Crashlytics, Firestore) | 2-2 나항의 Firebase 항목 | 미국 등 Google 데이터센터 소재 국가 | 앱 실행·이용 시 네트워크로 전송 | 이용 통계, 오류 수집, 요금 정보 제공 | 2-2 나항의 보유 기간 | policies.google.com/privacy |
+| Google LLC (AdMob) | 광고 식별자, IP 주소, 기기 정보 | 미국 등 | 광고 노출 시 네트워크로 전송 | 광고 게재 | 광고 사업자 정책에 따름 | policies.google.com/privacy |
 
 국외 이전의 거부 방법과 스토어 결제의 처리 방식은 제1부 제3조를 참고하세요. 광고 식별자 이용은 제1부 제5조 3항의 방법으로 제한할 수 있습니다.
 
