@@ -15875,5 +15875,29 @@
       "postURL": "Useful"
     }
   ],
-  "policy": []
+  "policy": [
+    {
+      "postID": "useful-privacy-policy-261118",
+      "postTitle": "개인정보 처리방침",
+      "postDate": "Nov 18. 2026",
+      "postTag": [
+        "Privacy",
+        "Policy"
+      ],
+      "postIsPinned": false,
+      "postURL": "useful-privacy-policy-261118"
+    },
+    {
+      "postID": "taximeter-terms-261117",
+      "postTitle": "택시미터기 이용약관",
+      "postDate": "Nov 17. 2026",
+      "postTag": [
+        "TaxiMeter",
+        "Android",
+        "iOS"
+      ],
+      "postIsPinned": false,
+      "postURL": "taximeter-terms-261117"
+    }
+  ]
 }
