@@ -1,7 +1,7 @@
 ---
 title: "Synology Jellyfin 설치로 미디어스트리밍 서비스 구축하기"
 date: "Sep 1, 2020"
-tag: ["Synology"]
+tag: ["NAS", "Jellyfin", "Synology", "XPEnology"]
 isPinned: true
 url: "200901-synology-jellyfin-install"
 ---

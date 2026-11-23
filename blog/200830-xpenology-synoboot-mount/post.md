@@ -1,7 +1,7 @@
 ---
 title: "XPEnology 내부에서 synoboot 마운트하기"
 date: "Aug 30, 2020"
-tag: ["Synology"]
+tag: ["NAS", "Synology", "XPEnology"]
 isPinned: false
 url: "200830-xpenology-synoboot-mount"
 ---

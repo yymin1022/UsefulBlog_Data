@@ -1,7 +1,7 @@
 ---
 title: "Docker Ubuntu 서비스 자동시작"
 date: "Aug 14, 2020"
-tag: ["OS"]
+tag: ["Docker", "Linux", "Synology", "Ubuntu"]
 isPinned: false
 url: "200814-synology-docker-ubuntu-service-startup"
 ---

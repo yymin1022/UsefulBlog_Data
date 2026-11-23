@@ -1,7 +1,7 @@
 ---
 title: "XPEnology NVMe SSD 캐시 활성화"
 date: "Aug 30, 2020"
-tag: ["Synology"]
+tag: ["NAS", "Synology", "XPEnology"]
 isPinned: false
 url: "200830-xpenology-nvme-ssd-cache-enable"
 ---

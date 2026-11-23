@@ -1,7 +1,7 @@
 ---
 title: "Pantech STONE Manager"
 date: "Aug 4, 2020"
-tag: ["Development"]
+tag: ["Java", "Development", "Linux", "macOS", "Windows"]
 isPinned: false
 url: "200804-stone-manager"
 ---

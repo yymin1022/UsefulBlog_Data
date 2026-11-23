@@ -1,7 +1,7 @@
 ---
 title: "XPEnology 가상DSM 시리얼로 정품 Synology 기능 사용하기"
 date: "Aug 30, 2020"
-tag: ["Synology"]
+tag: ["NAS", "Synology", "XPEnology"]
 isPinned: false
 url: "200830-xpenology-virtual-dsm-serial-number-patch"
 ---
