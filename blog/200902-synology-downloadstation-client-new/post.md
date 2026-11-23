@@ -1,7 +1,7 @@
 ---
 title: "Synology Download Station 클라이언트 V1.1"
 date: "Sep 2, 2020"
-tag: ["Development"]
+tag: ["Python", "Development", "Linux", "macOS", "Windows"]
 isPinned: false
 url: "200902-synology-downloadstation-client-new"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "XPEnology 정보센터의 CPU정보를 실제 CPU 정보로 변경하기"
 date: "Dec 24, 2020"
-tag: ["Synology"]
+tag: ["NAS", "Synology", "XPEnology"]
 isPinned: false
 url: "201224-xpenology-cpu-info-change"
 ---
