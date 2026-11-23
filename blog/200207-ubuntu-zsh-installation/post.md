@@ -1,7 +1,7 @@
 ---
 title: "Ubuntu 기본 쉘 zsh로 변경하고 커스텀하기"
 date: "Feb 7, 2020"
-tag: ["OS"]
+tag: ["Linux", "Server", "Ubuntu"]
 isPinned: false
 url: "200207-ubuntu-zsh-installation"
 ---

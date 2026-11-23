@@ -1,7 +1,7 @@
 ---
 title: "Ubuntu 소프트웨어 서버 변경하기"
 date: "Feb 6, 2020"
-tag: ["OS"]
+tag: ["Linux", "Server", "Ubuntu"]
 isPinned: false
 url: "200206-ubuntu-software-server-change"
 ---

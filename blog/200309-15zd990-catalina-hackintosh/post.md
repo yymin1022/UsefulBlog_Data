@@ -1,7 +1,7 @@
 ---
 title: "LG그램15 2019 macOS 10.15 Catalina 커스텀맥"
 date: "Mar 9, 2020"
-tag: ["OS"]
+tag: ["macOS", "Hackintosh", "gram"]
 isPinned: false
 url: "200309-15zd990-catalina-hackintosh"
 ---

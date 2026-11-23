@@ -1,7 +1,7 @@
 ---
 title: "오드로이드 H2 XPEnology 설치 가이드"
 date: "Mar 11, 2020"
-tag: ["Synology"]
+tag: ["NAS", "Odroid", "XPEnology"]
 isPinned: false
 url: "200311-odroid-h2-xpenology-guide"
 ---
