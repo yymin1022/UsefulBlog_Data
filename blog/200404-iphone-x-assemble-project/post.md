@@ -1,7 +1,7 @@
 ---
 title: "드래곤볼 에디션 : 아이폰X 직접조립 후기"
 date: "Apr 11, 2020"
-tag: ["Development"]
+tag: ["iPhone", "DIY"]
 isPinned: false
 url: "200404-iphone-x-assemble-project"
 ---
