@@ -1,7 +1,7 @@
 ---
 title: "Synology 역방향 프록시 HSTS 문제 해결하기"
 date: "Jan 1, 2021"
-tag: ["Synology"]
+tag: ["NAS", "Synology", "XPEnology", "Web"]
 isPinned: false
 url: "210101-synology-reverse-proxy-hsts-fix"
 ---
