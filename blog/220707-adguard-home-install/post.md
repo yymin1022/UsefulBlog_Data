@@ -1,7 +1,7 @@
 ---
 title: "Adguard Home로 광고차단 DNS 구축하기"
 date: "Jul 7, 2022"
-tag: ["adguard","dns","raspberrypi","linux"]
+tag: ["HomeServer","AdGuard", "DNS", "Linux", "RaspberryPi"]
 isPinned: true
 url: "220707-adguard-home-install"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Open VPN 구축으로 외부에서 내부망 접근하기"
 date: "Jul 15, 2022"
-tag: ["openvpn","odroid","linux","network"]
+tag: ["HomeServer","OpenVPN", "VPN", "Linux", "RaspberryPi"]
 isPinned: true
 url: "220715-openvpn-install"
 ---

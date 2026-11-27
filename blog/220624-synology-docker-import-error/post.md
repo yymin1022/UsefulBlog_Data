@@ -1,7 +1,7 @@
 ---
 title: "Synology Docker 컨테이너 복원 시 오류 해결방법"
 date: "June 24, 2022"
-tag: ["Docker","Synology"]
+tag: ["NAS", "Docker","Synology", "XPEnology"]
 isPinned: false
 url: "220624-synology-docker-import-error"
 ---

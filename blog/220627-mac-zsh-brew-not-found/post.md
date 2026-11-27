@@ -1,7 +1,7 @@
 ---
 title: "macOS brew 설치 시 Not Found 오류 해결방법"
 date: "June 27, 2022"
-tag: ["mac","zsh","brew"]
+tag: ["macOS","brew", "zsh"]
 isPinned: false
 url: "220627-mac-zsh-brew-not-found"
 ---
