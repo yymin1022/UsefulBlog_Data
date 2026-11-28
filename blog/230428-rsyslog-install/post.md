@@ -1,7 +1,7 @@
 ---
 title: "Syslog 통합서버 구축하기"
 date: "April 28, 2023"
-tag: ["linux","odroid","syslog","network"]
+tag: ["HomeServer","Linux","Syslog"]
 isPinned: true
 url: "230428-rsyslog-install"
 ---

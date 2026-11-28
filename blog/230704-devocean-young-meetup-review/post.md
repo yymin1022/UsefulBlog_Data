@@ -1,7 +1,7 @@
 ---
 title: "DEVOCEAN YOUNG 전용 7월 밋업 간단후기"
 date: "Jul 4, 2023"
-tag: ["SKT","DEVOCEAN","대학생","대외활동","데보션","대학생세미나","데보션영"]
+tag: ["DEVOCEAN","SKT","대학생","대외활동"]
 isPinned: false
 url: "230704-devocean-young-meetup-review"
 ---

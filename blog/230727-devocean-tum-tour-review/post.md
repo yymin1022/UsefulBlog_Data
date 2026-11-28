@@ -1,7 +1,7 @@
 ---
 title: "DEVOCEAN YOUNG T.um 투어 후기"
 date: "Jul 27, 2023"
-tag: ["SKT","DEVOCEAN","대학생","대외활동","데보션영"]
+tag: ["DEVOCEAN","SKT","대학생","대외활동"]
 isPinned: false
 url: "230727-devocean-tum-tour-review"
 ---

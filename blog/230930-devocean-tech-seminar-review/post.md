@@ -1,7 +1,7 @@
 ---
 title: "DEVOCEAN 9월 Tech 세미나 후기"
 date: "Sep 30. 2023"
-tag: ["DEVOCEAN","테크세미나","SKT","SKHynix"]
+tag: ["DEVOCEAN","SKT","대학생","대외활동"]
 isPinned: false
 url: "230930-devocean-tech-seminar-review"
 ---

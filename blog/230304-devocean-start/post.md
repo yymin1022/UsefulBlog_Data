@@ -1,7 +1,7 @@
 ---
 title: "SKT DEVOCEAN YOUNG 2기 발대식 후기"
 date: "Mar 04, 2023"
-tag: ["SKT","DEVOCEAN","대학생","대외활동"]
+tag: ["DEVOCEAN","SKT","대학생","대외활동"]
 isPinned: false
 url: "230304-devocean-start"
 ---
