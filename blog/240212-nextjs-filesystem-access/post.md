@@ -1,3 +1,11 @@
+---
+title: "Next.JS에서 서버의 파일시스템 접근하기"
+date: "Feb 12. 2024"
+tag: ["Web","Next.JS","Typescript"]
+isPinned: false
+url: "240212-nextjs-filesystem-access"
+---
+
 안녕하세요!<br>
 대학생 1인개발자 LR입니다!
 

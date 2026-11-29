@@ -1,7 +1,7 @@
 ---
 title: "Docker 캐시 정리하기"
 date: "Feb 10, 2024"
-tag: ["Docker","Linux"]
+tag: ["Docker", "Linux", "Synology", "Ubuntu"]
 isPinned: false
 url: "240210-docker-cache-cleanup"
 ---
