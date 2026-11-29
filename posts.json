@@ -66,7 +66,10 @@
       "postTitle": "Synology Jellyfin 설치로 미디어스트리밍 서비스 구축하기",
       "postDate": "Sep 1, 2020",
       "postTag": [
-        "Synology"
+        "NAS",
+        "Jellyfin",
+        "Synology",
+        "XPEnology"
       ],
       "postIsPinned": true,
       "postURL": "200901-synology-jellyfin-install"
@@ -240,7 +243,9 @@
       "postTitle": "XPEnology 정보센터의 CPU정보를 실제 CPU 정보로 변경하기",
       "postDate": "Dec 24, 2020",
       "postTag": [
-        "Synology"
+        "NAS",
+        "Synology",
+        "XPEnology"
       ],
       "postIsPinned": false,
       "postURL": "201224-xpenology-cpu-info-change"
@@ -250,7 +255,11 @@
       "postTitle": "Synology Download Station 클라이언트 V1.1",
       "postDate": "Sep 2, 2020",
       "postTag": [
-        "Development"
+        "Python",
+        "Development",
+        "Linux",
+        "macOS",
+        "Windows"
       ],
       "postIsPinned": false,
       "postURL": "200902-synology-downloadstation-client-new"
@@ -260,7 +269,9 @@
       "postTitle": "XPEnology NVMe SSD 캐시 활성화",
       "postDate": "Aug 30, 2020",
       "postTag": [
-        "Synology"
+        "NAS",
+        "Synology",
+        "XPEnology"
       ],
       "postIsPinned": false,
       "postURL": "200830-xpenology-nvme-ssd-cache-enable"
@@ -270,7 +281,9 @@
       "postTitle": "XPEnology 내부에서 synoboot 마운트하기",
       "postDate": "Aug 30, 2020",
       "postTag": [
-        "Synology"
+        "NAS",
+        "Synology",
+        "XPEnology"
       ],
       "postIsPinned": false,
       "postURL": "200830-xpenology-synoboot-mount"
@@ -280,7 +293,9 @@
       "postTitle": "XPEnology 가상DSM 시리얼로 정품 Synology 기능 사용하기",
       "postDate": "Aug 30, 2020",
       "postTag": [
-        "Synology"
+        "NAS",
+        "Synology",
+        "XPEnology"
       ],
       "postIsPinned": false,
       "postURL": "200830-xpenology-virtual-dsm-serial-number-patch"
@@ -290,7 +305,9 @@
       "postTitle": "오드로이드 H2 XPEnology 6.2.3 최신버전 설치 가이드",
       "postDate": "Aug 29, 2020",
       "postTag": [
-        "Synology"
+        "NAS",
+        "Odroid",
+        "XPEnology"
       ],
       "postIsPinned": false,
       "postURL": "200829-odroid-h2-xpenology-guide-new"
@@ -300,7 +317,11 @@
       "postTitle": "Synology Download Station 클라이언트 V1.0",
       "postDate": "Aug 24, 2020",
       "postTag": [
-        "Development"
+        "Python",
+        "Development",
+        "Linux",
+        "macOS",
+        "Windows"
       ],
       "postIsPinned": false,
       "postURL": "200824-synology-downloadstation-client"
@@ -310,7 +331,10 @@
       "postTitle": "Docker Ubuntu 서비스 자동시작",
       "postDate": "Aug 14, 2020",
       "postTag": [
-        "OS"
+        "Docker",
+        "Linux",
+        "Synology",
+        "Ubuntu"
       ],
       "postIsPinned": false,
       "postURL": "200814-synology-docker-ubuntu-service-startup"
@@ -320,7 +344,11 @@
       "postTitle": "Pantech STONE Manager",
       "postDate": "Aug 4, 2020",
       "postTag": [
-        "Development"
+        "Java",
+        "Development",
+        "Linux",
+        "macOS",
+        "Windows"
       ],
       "postIsPinned": false,
       "postURL": "200804-stone-manager"
@@ -330,7 +358,8 @@
       "postTitle": "드래곤볼 에디션 : 아이폰X 직접조립 후기",
       "postDate": "Apr 11, 2020",
       "postTag": [
-        "Development"
+        "iPhone",
+        "DIY"
       ],
       "postIsPinned": false,
       "postURL": "200404-iphone-x-assemble-project"
@@ -340,7 +369,9 @@
       "postTitle": "오드로이드 H2 XPEnology 설치 가이드",
       "postDate": "Mar 11, 2020",
       "postTag": [
-        "Synology"
+        "NAS",
+        "Odroid",
+        "XPEnology"
       ],
       "postIsPinned": false,
       "postURL": "200311-odroid-h2-xpenology-guide"
@@ -350,7 +381,9 @@
       "postTitle": "LG그램15 2019 macOS 10.15 Catalina 커스텀맥",
       "postDate": "Mar 9, 2020",
       "postTag": [
-        "OS"
+        "macOS",
+        "Hackintosh",
+        "gram"
       ],
       "postIsPinned": false,
       "postURL": "200309-15zd990-catalina-hackintosh"
@@ -360,7 +393,9 @@
       "postTitle": "Ubuntu 기본 쉘 zsh로 변경하고 커스텀하기",
       "postDate": "Feb 7, 2020",
       "postTag": [
-        "OS"
+        "Linux",
+        "Server",
+        "Ubuntu"
       ],
       "postIsPinned": false,
       "postURL": "200207-ubuntu-zsh-installation"
@@ -370,7 +405,9 @@
       "postTitle": "Ubuntu 소프트웨어 서버 변경하기",
       "postDate": "Feb 6, 2020",
       "postTag": [
-        "OS"
+        "Linux",
+        "Server",
+        "Ubuntu"
       ],
       "postIsPinned": false,
       "postURL": "200206-ubuntu-software-server-change"

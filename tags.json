@@ -2,16 +2,8 @@
   "blog": {
     "tags": [
       {
-        "name": "Synology",
-        "count": 8
-      },
-      {
-        "name": "OS",
-        "count": 5
-      },
-      {
-        "name": "Development",
-        "count": 4
+        "name": "NAS",
+        "count": 7
       },
       {
         "name": "SKT",
@@ -23,6 +15,14 @@
       },
       {
         "name": "Docker",
+        "count": 3
+      },
+      {
+        "name": "Linux",
+        "count": 2
+      },
+      {
+        "name": "Python",
         "count": 2
       },
       {
@@ -34,11 +34,23 @@
         "count": 1
       },
       {
+        "name": "iPhone",
+        "count": 1
+      },
+      {
+        "name": "Java",
+        "count": 1
+      },
+      {
         "name": "linux",
         "count": 1
       },
       {
         "name": "mac",
+        "count": 1
+      },
+      {
+        "name": "macOS",
         "count": 1
       },
       {
@@ -51,6 +63,14 @@
       },
       {
         "name": "openvpn",
+        "count": 1
+      },
+      {
+        "name": "OS",
+        "count": 1
+      },
+      {
+        "name": "Synology",
         "count": 1
       }
     ],
@@ -70,15 +90,10 @@
         "220707-adguard-home-install"
       ],
       "OS": [
-        "210202-synology-docker-vscode-install",
-        "200814-synology-docker-ubuntu-service-startup",
-        "200309-15zd990-catalina-hackintosh",
-        "200207-ubuntu-zsh-installation",
-        "200206-ubuntu-software-server-change"
+        "210202-synology-docker-vscode-install"
       ],
-      "Synology": [
+      "NAS": [
         "200901-synology-jellyfin-install",
-        "210101-synology-reverse-proxy-hsts-fix",
         "201224-xpenology-cpu-info-change",
         "200830-xpenology-nvme-ssd-cache-enable",
         "200830-xpenology-synoboot-mount",
@@ -91,7 +106,8 @@
       ],
       "Docker": [
         "240210-docker-cache-cleanup",
-        "220624-synology-docker-import-error"
+        "220624-synology-docker-import-error",
+        "200814-synology-docker-ubuntu-service-startup"
       ],
       "DEVOCEAN": [
         "230930-devocean-tech-seminar-review"
@@ -108,11 +124,25 @@
       "Notice": [
         "210124-blog-moving"
       ],
-      "Development": [
+      "Synology": [
+        "210101-synology-reverse-proxy-hsts-fix"
+      ],
+      "Python": [
         "200902-synology-downloadstation-client-new",
-        "200824-synology-downloadstation-client",
-        "200804-stone-manager",
+        "200824-synology-downloadstation-client"
+      ],
+      "Java": [
+        "200804-stone-manager"
+      ],
+      "iPhone": [
         "200404-iphone-x-assemble-project"
+      ],
+      "macOS": [
+        "200309-15zd990-catalina-hackintosh"
+      ],
+      "Linux": [
+        "200207-ubuntu-zsh-installation",
+        "200206-ubuntu-software-server-change"
       ]
     }
   },
