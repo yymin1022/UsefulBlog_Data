@@ -3,7 +3,7 @@
     "tags": [
       {
         "name": "NAS",
-        "count": 7
+        "count": 9
       },
       {
         "name": "SKT",
@@ -64,14 +64,6 @@
       {
         "name": "openvpn",
         "count": 1
-      },
-      {
-        "name": "OS",
-        "count": 1
-      },
-      {
-        "name": "Synology",
-        "count": 1
       }
     ],
     "postsByTag": {
@@ -89,11 +81,10 @@
       "adguard": [
         "220707-adguard-home-install"
       ],
-      "OS": [
-        "210202-synology-docker-vscode-install"
-      ],
       "NAS": [
+        "210202-synology-docker-vscode-install",
         "200901-synology-jellyfin-install",
+        "210101-synology-reverse-proxy-hsts-fix",
         "201224-xpenology-cpu-info-change",
         "200830-xpenology-nvme-ssd-cache-enable",
         "200830-xpenology-synoboot-mount",
@@ -123,9 +114,6 @@
       ],
       "Notice": [
         "210124-blog-moving"
-      ],
-      "Synology": [
-        "210101-synology-reverse-proxy-hsts-fix"
       ],
       "Python": [
         "200902-synology-downloadstation-client-new",

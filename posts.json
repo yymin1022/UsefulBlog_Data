@@ -56,7 +56,11 @@
       "postTitle": "Docker에 VSCode 설치해서 원격으로 코딩하기",
       "postDate": "Feb 2, 2021",
       "postTag": [
-        "OS"
+        "NAS",
+        "Development",
+        "Linux",
+        "VisualStudioCode",
+        "Web"
       ],
       "postIsPinned": true,
       "postURL": "210202-synology-docker-vscode-install"
@@ -233,7 +237,10 @@
       "postTitle": "Synology 역방향 프록시 HSTS 문제 해결하기",
       "postDate": "Jan 1, 2021",
       "postTag": [
-        "Synology"
+        "NAS",
+        "Synology",
+        "XPEnology",
+        "Web"
       ],
       "postIsPinned": false,
       "postURL": "210101-synology-reverse-proxy-hsts-fix"
