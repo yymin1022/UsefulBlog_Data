@@ -6,6 +6,7 @@
       "postDate": "May 22. 2026",
       "postTag": [
         "Android",
+        "AOSP",
         "LLaMA",
         "OS"
       ],
@@ -110,12 +111,25 @@
       "postTitle": "Axios에서 Localhost에 요청할 때 이슈 해결하기",
       "postDate": "Feb 13. 2024",
       "postTag": [
-        "Nodejs",
-        "Nextjs",
+        "Web",
+        "Next.JS",
+        "Node.JS",
         "Typescript"
       ],
       "postIsPinned": false,
       "postURL": "240213-node-localhost-ipv6-error"
+    },
+    {
+      "postID": "240212-nextjs-filesystem-access",
+      "postTitle": "Next.JS에서 서버의 파일시스템 접근하기",
+      "postDate": "Feb 12. 2024",
+      "postTag": [
+        "Web",
+        "Next.JS",
+        "Typescript"
+      ],
+      "postIsPinned": false,
+      "postURL": "240212-nextjs-filesystem-access"
     },
     {
       "postID": "240210-docker-cache-cleanup",
@@ -123,7 +137,9 @@
       "postDate": "Feb 10, 2024",
       "postTag": [
         "Docker",
-        "Linux"
+        "Linux",
+        "Synology",
+        "Ubuntu"
       ],
       "postIsPinned": false,
       "postURL": "240210-docker-cache-cleanup"
