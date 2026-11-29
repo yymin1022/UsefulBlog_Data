@@ -30,10 +30,11 @@
       "postTitle": "Open VPN 구축으로 외부에서 내부망 접근하기",
       "postDate": "Jul 15, 2022",
       "postTag": [
-        "openvpn",
-        "odroid",
-        "linux",
-        "network"
+        "HomeServer",
+        "OpenVPN",
+        "VPN",
+        "Linux",
+        "RaspberryPi"
       ],
       "postIsPinned": true,
       "postURL": "220715-openvpn-install"
@@ -43,10 +44,11 @@
       "postTitle": "Adguard Home로 광고차단 DNS 구축하기",
       "postDate": "Jul 7, 2022",
       "postTag": [
-        "adguard",
-        "dns",
-        "raspberrypi",
-        "linux"
+        "HomeServer",
+        "AdGuard",
+        "DNS",
+        "Linux",
+        "RaspberryPi"
       ],
       "postIsPinned": true,
       "postURL": "220707-adguard-home-install"
@@ -56,7 +58,7 @@
       "postTitle": "Docker에 VSCode 설치해서 원격으로 코딩하기",
       "postDate": "Feb 2, 2021",
       "postTag": [
-        "NAS",
+        "HomeServer",
         "Development",
         "Linux",
         "VisualStudioCode",
@@ -204,9 +206,9 @@
       "postTitle": "macOS brew 설치 시 Not Found 오류 해결방법",
       "postDate": "June 27, 2022",
       "postTag": [
-        "mac",
-        "zsh",
-        "brew"
+        "macOS",
+        "brew",
+        "zsh"
       ],
       "postIsPinned": false,
       "postURL": "220627-mac-zsh-brew-not-found"
@@ -216,8 +218,10 @@
       "postTitle": "Synology Docker 컨테이너 복원 시 오류 해결방법",
       "postDate": "June 24, 2022",
       "postTag": [
+        "NAS",
         "Docker",
-        "Synology"
+        "Synology",
+        "XPEnology"
       ],
       "postIsPinned": false,
       "postURL": "220624-synology-docker-import-error"
