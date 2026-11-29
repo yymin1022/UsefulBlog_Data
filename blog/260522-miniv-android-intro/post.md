@@ -1,7 +1,7 @@
 ---
 title: "Project MINI-V: Intro"
 date: "May 22. 2026"
-tag: ["Android","LLaMA","OS"]
+tag: ["Android","AOSP","LLaMA","OS"]
 isPinned: true
 url: "260522-miniv-android-intro"
 ---
