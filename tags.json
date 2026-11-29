@@ -6,15 +6,15 @@
         "count": 9
       },
       {
-        "name": "SKT",
+        "name": "DEVOCEAN",
+        "count": 5
+      },
+      {
+        "name": "HomeServer",
         "count": 4
       },
       {
         "name": "Android",
-        "count": 3
-      },
-      {
-        "name": "HomeServer",
         "count": 3
       },
       {
@@ -34,19 +34,11 @@
         "count": 2
       },
       {
-        "name": "DEVOCEAN",
-        "count": 1
-      },
-      {
         "name": "iPhone",
         "count": 1
       },
       {
         "name": "Java",
-        "count": 1
-      },
-      {
-        "name": "linux",
         "count": 1
       },
       {
@@ -64,10 +56,8 @@
         "260608-miniv-android-service-test",
         "260606-miniv-android-aidl-service"
       ],
-      "linux": [
-        "230428-rsyslog-install"
-      ],
       "HomeServer": [
+        "230428-rsyslog-install",
         "220715-openvpn-install",
         "220707-adguard-home-install",
         "210202-synology-docker-vscode-install"
@@ -91,9 +81,7 @@
         "200814-synology-docker-ubuntu-service-startup"
       ],
       "DEVOCEAN": [
-        "230930-devocean-tech-seminar-review"
-      ],
-      "SKT": [
+        "230930-devocean-tech-seminar-review",
         "230825-devocean-young-meetup-review",
         "230727-devocean-tum-tour-review",
         "230704-devocean-young-meetup-review",

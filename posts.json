@@ -17,10 +17,9 @@
       "postTitle": "Syslog 통합서버 구축하기",
       "postDate": "April 28, 2023",
       "postTag": [
-        "linux",
-        "odroid",
-        "syslog",
-        "network"
+        "HomeServer",
+        "Linux",
+        "Syslog"
       ],
       "postIsPinned": true,
       "postURL": "230428-rsyslog-install"
@@ -135,9 +134,9 @@
       "postDate": "Sep 30. 2023",
       "postTag": [
         "DEVOCEAN",
-        "테크세미나",
         "SKT",
-        "SKHynix"
+        "대학생",
+        "대외활동"
       ],
       "postIsPinned": false,
       "postURL": "230930-devocean-tech-seminar-review"
@@ -147,13 +146,10 @@
       "postTitle": "DEVOCEAN YOUNG 전용 8월 밋업 간단후기",
       "postDate": "Aug 25, 2023",
       "postTag": [
-        "SKT",
         "DEVOCEAN",
+        "SKT",
         "대학생",
-        "대외활동",
-        "데보션",
-        "대학생세미나",
-        "데보션영"
+        "대외활동"
       ],
       "postIsPinned": false,
       "postURL": "230825-devocean-young-meetup-review"
@@ -163,11 +159,10 @@
       "postTitle": "DEVOCEAN YOUNG T.um 투어 후기",
       "postDate": "Jul 27, 2023",
       "postTag": [
-        "SKT",
         "DEVOCEAN",
+        "SKT",
         "대학생",
-        "대외활동",
-        "데보션영"
+        "대외활동"
       ],
       "postIsPinned": false,
       "postURL": "230727-devocean-tum-tour-review"
@@ -177,13 +172,10 @@
       "postTitle": "DEVOCEAN YOUNG 전용 7월 밋업 간단후기",
       "postDate": "Jul 4, 2023",
       "postTag": [
-        "SKT",
         "DEVOCEAN",
+        "SKT",
         "대학생",
-        "대외활동",
-        "데보션",
-        "대학생세미나",
-        "데보션영"
+        "대외활동"
       ],
       "postIsPinned": false,
       "postURL": "230704-devocean-young-meetup-review"
@@ -193,8 +185,8 @@
       "postTitle": "SKT DEVOCEAN YOUNG 2기 발대식 후기",
       "postDate": "Mar 04, 2023",
       "postTag": [
-        "SKT",
         "DEVOCEAN",
+        "SKT",
         "대학생",
         "대외활동"
       ],
