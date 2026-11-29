@@ -1,7 +1,7 @@
 ---
 title: "Docker에 VSCode 설치해서 원격으로 코딩하기"
 date: "Feb 2, 2021"
-tag: ["NAS", "Development", "Linux", "VisualStudioCode", "Web"]
+tag: ["HomeServer", "Development", "Linux", "VisualStudioCode", "Web"]
 isPinned: true
 url: "210202-synology-docker-vscode-install"
 ---
