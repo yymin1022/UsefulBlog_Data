@@ -74,6 +74,42 @@ url: "Useful"
 
 ---
 
+### Mobile Projects
+
+- Taxi Meter ([Android](https://github.com/yymin1022/TaxiMeter_Android) / [iOS](https://github.com/yymin1022/TaxiMeter_iOS))
+  - GPS 기반 앱 미터기 프로젝트. 30만+ 다운로드 기록
+  - 2019년 Android 출시 후 2024년 [Flutter](https://github.com/yymin1022/TaxiMeter_Flutter) 크로스플랫폼 출시를 거쳐 2026년 Android / iOS 네이티브 출시
+  - [Google Play](https://play.google.com/store/apps/details?id=com.yong.taximeter)
+  - [Apple Appstore](https://apps.apple.com/kr/app/%ED%83%9D%EC%8B%9C%EB%AF%B8%ED%84%B0%EA%B8%B0/id6624311119)
+- Always On Display ([Android](https://github.com/yymin1022/AlwaysOnDisplay))
+  - 모든 기기에서 Always On Display 기능을 구현한 프로젝트. 20만+ 다운로드 기록
+  - 2016년 Android 출시
+  - [Google Play](https://play.google.com/store/apps/details?id=com.yong.aod)
+- 중앙대학교 서울캠퍼스 107관 / 310관 건물안내 키오스크 (Android)
+  - 2020년 중앙대학교 동아리연합회 & 경영경제대학 제의로 개발 및 설치
+  - [107관(학생회관)](https://github.com/yymin1022/CAUKiosk_107)
+  - [310관(경영경제관)](https://github.com/yymin1022/CAUKiosk_310)
+
+### Web Projects
+
+- [CECOM - 중앙대학교 컴퓨터 하드웨어 중앙동아리](https://cecom.dev) - Next.JS
+- [Def:Con - 대학생 프로그래밍 팀](https://defcon.or.kr) - Next.JS
+- [Useful Blog](https://useful-min.dev) - Next.JS
+
+### Other Projects
+
+- Linux
+  - [CECOM4CUT](https://github.com/yymin1022/CECOM4CUT) : Raspberry Pi 기반 영수증 포토부스 프로젝트
+- Python
+  - [Wa.. API](https://github.com/yymin1022/Wa_API) : FastAPI, Gemini API - 다양한 채팅에 반응하는 응답을 생성해주는 API 서버
+  - [Wa.. 디스코드 챗봇](https://github.com/yymin1022/Wa_Bot_Discord) : [Wa.. API](https://github.com/yymin1022/Wa_API) 기반 디스코드 챗봇
+  - [Wa.. 텔레그램 챗봇](https://github.com/yymin1022/Wa_Bot_Telegram) : [Wa.. API](https://github.com/yymin1022/Wa_API) 기반 텔레그램 챗봇
+  - [텔레그램 스티커 변환 챗봇](https://github.com/yymin1022/KakaoEmoticon2TelegramSticker) : 카카오톡 이모티콘을 텔레그램 스티커팩으로 변환해주는 챗봇
+  - [Synology DownloadStation Client](https://github.com/yymin1022/Synology_DownloadStation_Client) : QT GUI - Synology NAS의 DownloadStation 기능을 편리하게 사용하기 위한 프로그램
+- ...more on my [GitHub](https://github.com/yymin1022?tab=repositories)
+
+---
+
 ### What can I do?
 
 - Android
@@ -109,42 +145,6 @@ url: "Useful"
    - Pure HTML (But it is not Programming)
    - Next.JS / Node.JS / React.JS
    - Anything with Restful API
-
----
-
-### Mobile Projects
-
-- Taxi Meter ([Android](https://github.com/yymin1022/TaxiMeter_Android) / [iOS](https://github.com/yymin1022/TaxiMeter_iOS))
-  - GPS 기반 앱 미터기 프로젝트. 30만+ 다운로드 기록
-  - 2019년 Android 출시 후 2024년 [Flutter](https://github.com/yymin1022/TaxiMeter_Flutter) 크로스플랫폼 출시를 거쳐 2026년 Android / iOS 네이티브 출시
-  - [Google Play](https://play.google.com/store/apps/details?id=com.yong.taximeter)
-  - [Apple Appstore](https://apps.apple.com/kr/app/%ED%83%9D%EC%8B%9C%EB%AF%B8%ED%84%B0%EA%B8%B0/id6624311119)
-- Always On Display ([Android](https://github.com/yymin1022/AlwaysOnDisplay))
-  - 모든 기기에서 Always On Display 기능을 구현한 프로젝트. 20만+ 다운로드 기록
-  - 2016년 Android 출시
-  - [Google Play](https://play.google.com/store/apps/details?id=com.yong.aod)
-- 중앙대학교 서울캠퍼스 107관 / 310관 건물안내 키오스크 (Android)
-  - 2020년 중앙대학교 동아리연합회 & 경영경제대학 제의로 개발 및 설치
-  - [107관(학생회관)](https://github.com/yymin1022/CAUKiosk_107)
-  - [310관(경영경제관)](https://github.com/yymin1022/CAUKiosk_310)
-
-### Web Projects
-
-- [CECOM - 중앙대학교 컴퓨터 하드웨어 중앙동아리](https://cecom.dev) - Next.JS
-- [Def:Con - 대학생 프로그래밍 팀](https://defcon.or.kr) - Next.JS
-- [Useful Blog](https://useful-min.dev) - Next.JS
-
-### Other Projects
-
-- Linux
-  - [CECOM4CUT](https://github.com/yymin1022/CECOM4CUT) : Raspberry Pi 기반 영수증 포토부스 프로젝트
-- Python
-  - [Wa.. API](https://github.com/yymin1022/Wa_API) : FastAPI, Gemini API - 다양한 채팅에 반응하는 응답을 생성해주는 API 서버
-  - [Wa.. 디스코드 챗봇](https://github.com/yymin1022/Wa_Bot_Discord) : [Wa.. API](https://github.com/yymin1022/Wa_API) 기반 디스코드 챗봇
-  - [Wa.. 텔레그램 챗봇](https://github.com/yymin1022/Wa_Bot_Telegram) : [Wa.. API](https://github.com/yymin1022/Wa_API) 기반 텔레그램 챗봇
-  - [텔레그램 스티커 변환 챗봇](https://github.com/yymin1022/KakaoEmoticon2TelegramSticker) : 카카오톡 이모티콘을 텔레그램 스티커팩으로 변환해주는 챗봇
-  - [Synology DownloadStation Client](https://github.com/yymin1022/Synology_DownloadStation_Client) : QT GUI - Synology NAS의 DownloadStation 기능을 편리하게 사용하기 위한 프로그램
-- ...more on my [GitHub](https://github.com/yymin1022?tab=repositories)
 
 ---
 
