@@ -460,9 +460,10 @@
       "postTitle": "UsefulBlog Web",
       "postDate": "Aug 2026",
       "postTag": [
+        "Web",
         "Next.js",
-        "TypeScript",
-        "React"
+        "React.js",
+        "TypeScript"
       ],
       "postIsPinned": false,
       "postURL": "260801-usefulblog-web"
@@ -518,7 +519,7 @@
       "postDate": "Aug 2024",
       "postTag": [
         "Web",
-        "React",
+        "React.js",
         "TypeScript"
       ],
       "postIsPinned": false,
