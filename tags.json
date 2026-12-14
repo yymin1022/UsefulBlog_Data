@@ -122,6 +122,10 @@
         "count": 4
       },
       {
+        "name": "Web",
+        "count": 2
+      },
+      {
         "name": "Flutter",
         "count": 1
       },
@@ -135,14 +139,6 @@
       },
       {
         "name": "KMP",
-        "count": 1
-      },
-      {
-        "name": "Next.js",
-        "count": 1
-      },
-      {
-        "name": "Web",
         "count": 1
       }
     ],
@@ -164,8 +160,9 @@
         "160827-pantech-im100-keyboard",
         "160824-pantech-im100-music"
       ],
-      "Next.js": [
-        "260801-usefulblog-web"
+      "Web": [
+        "260801-usefulblog-web",
+        "240801-cecom-web"
       ],
       "KMP": [
         "251201-taximeter-kmp"
@@ -178,9 +175,6 @@
       ],
       "Flutter": [
         "241201-taximeter-flutter"
-      ],
-      "Web": [
-        "240801-cecom-web"
       ],
       "Java": [
         "200804-stone-manager"
